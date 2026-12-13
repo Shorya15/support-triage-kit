@@ -1,0 +1,15 @@
+2026-11-02 09:14:01 INFO [api-gateway] Request GET /v1/users/8812 completed in 42 ms
+2026-11-02 09:14:03 ERROR [push-service] Failed to send push to device token 'f3a9c1e2b7d84410a0c9' for user priya@example.com: InvalidRegistration
+2026-11-02 09:14:05 WARN [api-gateway] Rate limit reached for workspace 4410, retry after 30 s
+2026-11-02 09:14:07 ERROR [push-service] Failed to send push to device token 'a11b22c33d44e55f6677' for user rahul@example.com: InvalidRegistration
+2026-11-02 09:14:09 INFO [campaign-worker] Campaign 771 scheduled for 120000 users
+2026-11-02 09:14:12 ERROR [email-service] SMTP 550 rejected message 5c1f0f7e-2f6a-4a5e-9c0b-3f4e7d2a1b90 to anita@example.org: domain has no SPF record
+2026-11-02 09:14:15 ERROR [push-service] Failed to send push to device token '9988aabbccddeeff0011' for user john@example.com: InvalidRegistration
+2026-11-02 09:14:18 WARN [api-gateway] Rate limit reached for workspace 4410, retry after 30 s
+2026-11-02 09:14:20 ERROR [db] Connection pool exhausted after 30000 ms (active=50, idle=0)
+2026-11-02 09:14:22 ERROR [email-service] SMTP 550 rejected message 0a9b8c7d-6e5f-4a3b-2c1d-0e9f8a7b6c5d to dev@example.org: domain has no SPF record
+2026-11-02 09:14:25 INFO [api-gateway] Request POST /v1/events completed in 87 ms
+2026-11-02 09:14:27 ERROR [push-service] Failed to send push to device token '1234567890abcdef1234' for user sara@example.com: InvalidRegistration
+{"timestamp": "2026-11-02 09:14:30", "level": "error", "service": "db", "message": "Connection pool exhausted after 30000 ms (active=50, idle=0)"}
+{"timestamp": "2026-11-02 09:14:33", "level": "warning", "service": "api-gateway", "message": "Rate limit reached for workspace 9021, retry after 30 s"}
+2026-11-02 09:14:35 FATAL [campaign-worker] Worker crashed: NullPointerException at SegmentResolver.java:212

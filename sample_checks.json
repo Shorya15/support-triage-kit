@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "name": "Public health endpoint",
+      "url": "https://httpbin.org/status/200",
+      "expected_status": 200
+    },
+    {
+      "name": "Get user profile",
+      "url": "https://httpbin.org/bearer",
+      "headers": { "Authorization": "Bearer ${DEMO_API_TOKEN}" },
+      "expected_status": 200
+    },
+    {
+      "name": "Track event (rate limited)",
+      "method": "POST",
+      "url": "https://httpbin.org/status/429",
+      "body": { "event": "purchase", "user_id": "u_123" },
+      "expected_status": 200
+    },
+    {
+      "name": "Slow report export",
+      "url": "https://httpbin.org/delay/2",
+      "expected_status": 200,
+      "slow_ms": 1500
+    },
+    {
+      "name": "Campaign service",
+      "url": "https://httpbin.org/status/503",
+      "expected_status": 200
+    }
+  ]
+}
